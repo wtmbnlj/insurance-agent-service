@@ -57,3 +57,9 @@ postgres/               初始化 SQL
 - **max_tokens 截断**：条款清洗时 `max_tokens=10000` 会把整篇 Markdown 截断，而切分发生在清洗之后 —— 第 8 章疾病定义只剩 1,688 字。提到 64000 后恢复 38,407 字。
 - **重排放客户端**：Milvus 3.x 的 rerank 不支持 `ali` provider，改成 Python 侧调 DashScope，失败时降级保留原序，不阻塞主流程。
 - **父子块回表**：子块用于精确匹配，父块提供上下文，避免把整个章节塞进向量库导致召回偏移。
+
+<!-- 界面截图：把截图放到 docs/screenshots/ 后，取消下面注释并改文件名
+## 界面截图
+
+![界面截图](docs/screenshots/home.png)
+-->
